@@ -1,4 +1,4 @@
-package school;
+package bis;
 
 /* Otestování tříd Station a RainfallRecord
 
